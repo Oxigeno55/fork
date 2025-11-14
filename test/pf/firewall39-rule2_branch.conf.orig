@@ -1,0 +1,11 @@
+# Policy compiler errors and warnings:
+# firewall39:rule2_branch:0: warning: Changing rule direction due to self reference
+# 
+# Rule  rule2_branch 0 (global)
+# firewall39:rule2_branch:0: warning: Changing rule direction due to self reference
+
+pass in   quick inet  from any  to self keep state 
+# 
+# Rule  rule2_branch 1 (global)
+block  log  quick inet  from any  to any 
+

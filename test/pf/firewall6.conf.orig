@@ -1,0 +1,18 @@
+
+
+
+# Policy compiler errors and warnings:
+# firewall6:Policy:1: warning: Changing rule direction due to self reference
+# 
+# Rule  0 (eth1)
+block in   log  quick on eth1 inet  from any  to ! self 
+# 
+# Rule  1 (global)
+# firewall6:Policy:1: warning: Changing rule direction due to self reference
+
+block in   quick inet  from any  to ! self 
+# 
+# Rule  fallback rule
+#    fallback rule 
+block  quick inet  from any  to any 
+
